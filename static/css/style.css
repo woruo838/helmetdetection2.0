@@ -1,0 +1,5 @@
+body { background-color: #f7f7f8; }
+.upload-area { min-height: 160px; }
+img { max-height: 360px; object-fit: contain; }
+.card-header { font-weight: 600; }
+footer { margin-top: 24px; }
